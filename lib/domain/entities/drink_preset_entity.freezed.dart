@@ -26,16 +26,21 @@ $DrinkPresetEntityCopyWith<DrinkPresetEntity> get copyWith => _$DrinkPresetEntit
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is DrinkPresetEntity&&(identical(other.id, id) || other.id == id)&&(identical(other.amountMl, amountMl) || other.amountMl == amountMl)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder));
+  final _this = this as DrinkPresetEntity;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DrinkPresetEntity&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.amountMl, _this.amountMl) || other.amountMl == _this.amountMl)&&(identical(other.sortOrder, _this.sortOrder) || other.sortOrder == _this.sortOrder));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,id,amountMl,sortOrder);
+int get hashCode {
+  final _this = this as DrinkPresetEntity;
+  return Object.hash(runtimeType,_this.id,_this.amountMl,_this.sortOrder);
+}
 
 @override
 String toString() {
-  return 'DrinkPresetEntity(id: $id, amountMl: $amountMl, sortOrder: $sortOrder)';
+  final _this = this as DrinkPresetEntity;
+  return 'DrinkPresetEntity(id: ${_this.id}, amountMl: ${_this.amountMl}, sortOrder: ${_this.sortOrder})';
 }
 
 
@@ -226,16 +231,18 @@ _$DrinkPresetEntityCopyWith<_DrinkPresetEntity> get copyWith => __$DrinkPresetEn
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DrinkPresetEntity&&(identical(other.id, id) || other.id == id)&&(identical(other.amountMl, amountMl) || other.amountMl == amountMl)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _DrinkPresetEntity&&(identical(other.id, id) || other.id == id)&&(identical(other.amountMl, amountMl) || other.amountMl == amountMl)&&(identical(other.sortOrder, sortOrder) || other.sortOrder == sortOrder));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,id,amountMl,sortOrder);
+int get hashCode {
+    return Object.hash(runtimeType,id,amountMl,sortOrder);
+}
 
 @override
 String toString() {
-  return 'DrinkPresetEntity(id: $id, amountMl: $amountMl, sortOrder: $sortOrder)';
+    return 'DrinkPresetEntity(id: $id, amountMl: $amountMl, sortOrder: $sortOrder)';
 }
 
 

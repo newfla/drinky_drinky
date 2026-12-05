@@ -1,6 +1,6 @@
 name: drinky_drinky
 description: "A hydration tracking app that helps you meet your daily water goal."
-publish_to: 'none'
+publish_to: "none"
 
 version: 1.0.1+2
 
@@ -29,7 +29,7 @@ dependencies:
 
   # UI Components
   percent_indicator: ^4.2.5
-  table_calendar: ^3.2.1
+  table_calendar: ^4.0.0-dev.1
 
   # Charts
   fl_chart: ^1.2.0
@@ -40,10 +40,10 @@ dependencies:
   intl: ^0.20.3
 
   # Theming
-  dynamic_color: ^1.9.0
+  dynamic_color: ^2.1.0
 
   # Notifications
-  flutter_local_notifications: ^22.3.0
+  flutter_local_notifications: ^23.0.4
   timezone: ^0.11.1
   flutter_timezone: ^5.1.0
   permission_handler: ^13.0.1
@@ -51,6 +51,8 @@ dependencies:
   # Data Classes
   freezed_annotation: ^3.1.0
   json_annotation: ^4.12.0
+
+  material_ui: any
 
 dev_dependencies:
   flutter_test:

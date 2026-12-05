@@ -1589,7 +1589,16 @@ class $$WaterEntriesTableTableManager
                 dateKey: dateKey,
               ),
           withReferenceMapper: (p0) => p0
-              .map((e) => (e.readTable(table), BaseReferences(db, table, e)))
+              .map(
+                (e) => (
+                  e.readTable<$WaterEntriesTable, WaterEntry>(table),
+                  BaseReferences<_$AppDatabase, $WaterEntriesTable, WaterEntry>(
+                    db,
+                    table,
+                    e,
+                  ),
+                ),
+              )
               .toList(),
           prefetchHooksCallback: null,
         ),
@@ -1875,7 +1884,16 @@ class $$UserSettingsTableTableManager
                 applyFromTomorrow: applyFromTomorrow,
               ),
           withReferenceMapper: (p0) => p0
-              .map((e) => (e.readTable(table), BaseReferences(db, table, e)))
+              .map(
+                (e) => (
+                  e.readTable<$UserSettingsTable, UserSetting>(table),
+                  BaseReferences<
+                    _$AppDatabase,
+                    $UserSettingsTable,
+                    UserSetting
+                  >(db, table, e),
+                ),
+              )
               .toList(),
           prefetchHooksCallback: null,
         ),
@@ -2031,7 +2049,16 @@ class $$DrinkPresetsTableTableManager
                 sortOrder: sortOrder,
               ),
           withReferenceMapper: (p0) => p0
-              .map((e) => (e.readTable(table), BaseReferences(db, table, e)))
+              .map(
+                (e) => (
+                  e.readTable<$DrinkPresetsTable, DrinkPreset>(table),
+                  BaseReferences<
+                    _$AppDatabase,
+                    $DrinkPresetsTable,
+                    DrinkPreset
+                  >(db, table, e),
+                ),
+              )
               .toList(),
           prefetchHooksCallback: null,
         ),
@@ -2193,7 +2220,16 @@ class $$TargetHistoryTableTableManager
                 targetMl: targetMl,
               ),
           withReferenceMapper: (p0) => p0
-              .map((e) => (e.readTable(table), BaseReferences(db, table, e)))
+              .map(
+                (e) => (
+                  e.readTable<$TargetHistoryTable, TargetHistoryData>(table),
+                  BaseReferences<
+                    _$AppDatabase,
+                    $TargetHistoryTable,
+                    TargetHistoryData
+                  >(db, table, e),
+                ),
+              )
               .toList(),
           prefetchHooksCallback: null,
         ),

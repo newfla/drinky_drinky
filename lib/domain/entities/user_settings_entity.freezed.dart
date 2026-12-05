@@ -26,16 +26,21 @@ $UserSettingsEntityCopyWith<UserSettingsEntity> get copyWith => _$UserSettingsEn
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UserSettingsEntity&&(identical(other.dailyTargetMl, dailyTargetMl) || other.dailyTargetMl == dailyTargetMl)&&(identical(other.notificationIntervalMinutes, notificationIntervalMinutes) || other.notificationIntervalMinutes == notificationIntervalMinutes)&&(identical(other.dndStartHour, dndStartHour) || other.dndStartHour == dndStartHour)&&(identical(other.dndStartMinute, dndStartMinute) || other.dndStartMinute == dndStartMinute)&&(identical(other.dndEndHour, dndEndHour) || other.dndEndHour == dndEndHour)&&(identical(other.dndEndMinute, dndEndMinute) || other.dndEndMinute == dndEndMinute)&&(identical(other.dndEnabled, dndEnabled) || other.dndEnabled == dndEnabled)&&(identical(other.applyFromTomorrow, applyFromTomorrow) || other.applyFromTomorrow == applyFromTomorrow));
+  final _this = this as UserSettingsEntity;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UserSettingsEntity&&(identical(other.dailyTargetMl, _this.dailyTargetMl) || other.dailyTargetMl == _this.dailyTargetMl)&&(identical(other.notificationIntervalMinutes, _this.notificationIntervalMinutes) || other.notificationIntervalMinutes == _this.notificationIntervalMinutes)&&(identical(other.dndStartHour, _this.dndStartHour) || other.dndStartHour == _this.dndStartHour)&&(identical(other.dndStartMinute, _this.dndStartMinute) || other.dndStartMinute == _this.dndStartMinute)&&(identical(other.dndEndHour, _this.dndEndHour) || other.dndEndHour == _this.dndEndHour)&&(identical(other.dndEndMinute, _this.dndEndMinute) || other.dndEndMinute == _this.dndEndMinute)&&(identical(other.dndEnabled, _this.dndEnabled) || other.dndEnabled == _this.dndEnabled)&&(identical(other.applyFromTomorrow, _this.applyFromTomorrow) || other.applyFromTomorrow == _this.applyFromTomorrow));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,dailyTargetMl,notificationIntervalMinutes,dndStartHour,dndStartMinute,dndEndHour,dndEndMinute,dndEnabled,applyFromTomorrow);
+int get hashCode {
+  final _this = this as UserSettingsEntity;
+  return Object.hash(runtimeType,_this.dailyTargetMl,_this.notificationIntervalMinutes,_this.dndStartHour,_this.dndStartMinute,_this.dndEndHour,_this.dndEndMinute,_this.dndEnabled,_this.applyFromTomorrow);
+}
 
 @override
 String toString() {
-  return 'UserSettingsEntity(dailyTargetMl: $dailyTargetMl, notificationIntervalMinutes: $notificationIntervalMinutes, dndStartHour: $dndStartHour, dndStartMinute: $dndStartMinute, dndEndHour: $dndEndHour, dndEndMinute: $dndEndMinute, dndEnabled: $dndEnabled, applyFromTomorrow: $applyFromTomorrow)';
+  final _this = this as UserSettingsEntity;
+  return 'UserSettingsEntity(dailyTargetMl: ${_this.dailyTargetMl}, notificationIntervalMinutes: ${_this.notificationIntervalMinutes}, dndStartHour: ${_this.dndStartHour}, dndStartMinute: ${_this.dndStartMinute}, dndEndHour: ${_this.dndEndHour}, dndEndMinute: ${_this.dndEndMinute}, dndEnabled: ${_this.dndEnabled}, applyFromTomorrow: ${_this.applyFromTomorrow})';
 }
 
 
@@ -236,16 +241,18 @@ _$UserSettingsEntityCopyWith<_UserSettingsEntity> get copyWith => __$UserSetting
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UserSettingsEntity&&(identical(other.dailyTargetMl, dailyTargetMl) || other.dailyTargetMl == dailyTargetMl)&&(identical(other.notificationIntervalMinutes, notificationIntervalMinutes) || other.notificationIntervalMinutes == notificationIntervalMinutes)&&(identical(other.dndStartHour, dndStartHour) || other.dndStartHour == dndStartHour)&&(identical(other.dndStartMinute, dndStartMinute) || other.dndStartMinute == dndStartMinute)&&(identical(other.dndEndHour, dndEndHour) || other.dndEndHour == dndEndHour)&&(identical(other.dndEndMinute, dndEndMinute) || other.dndEndMinute == dndEndMinute)&&(identical(other.dndEnabled, dndEnabled) || other.dndEnabled == dndEnabled)&&(identical(other.applyFromTomorrow, applyFromTomorrow) || other.applyFromTomorrow == applyFromTomorrow));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UserSettingsEntity&&(identical(other.dailyTargetMl, dailyTargetMl) || other.dailyTargetMl == dailyTargetMl)&&(identical(other.notificationIntervalMinutes, notificationIntervalMinutes) || other.notificationIntervalMinutes == notificationIntervalMinutes)&&(identical(other.dndStartHour, dndStartHour) || other.dndStartHour == dndStartHour)&&(identical(other.dndStartMinute, dndStartMinute) || other.dndStartMinute == dndStartMinute)&&(identical(other.dndEndHour, dndEndHour) || other.dndEndHour == dndEndHour)&&(identical(other.dndEndMinute, dndEndMinute) || other.dndEndMinute == dndEndMinute)&&(identical(other.dndEnabled, dndEnabled) || other.dndEnabled == dndEnabled)&&(identical(other.applyFromTomorrow, applyFromTomorrow) || other.applyFromTomorrow == applyFromTomorrow));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,dailyTargetMl,notificationIntervalMinutes,dndStartHour,dndStartMinute,dndEndHour,dndEndMinute,dndEnabled,applyFromTomorrow);
+int get hashCode {
+    return Object.hash(runtimeType,dailyTargetMl,notificationIntervalMinutes,dndStartHour,dndStartMinute,dndEndHour,dndEndMinute,dndEnabled,applyFromTomorrow);
+}
 
 @override
 String toString() {
-  return 'UserSettingsEntity(dailyTargetMl: $dailyTargetMl, notificationIntervalMinutes: $notificationIntervalMinutes, dndStartHour: $dndStartHour, dndStartMinute: $dndStartMinute, dndEndHour: $dndEndHour, dndEndMinute: $dndEndMinute, dndEnabled: $dndEnabled, applyFromTomorrow: $applyFromTomorrow)';
+    return 'UserSettingsEntity(dailyTargetMl: $dailyTargetMl, notificationIntervalMinutes: $notificationIntervalMinutes, dndStartHour: $dndStartHour, dndStartMinute: $dndStartMinute, dndEndHour: $dndEndHour, dndEndMinute: $dndEndMinute, dndEnabled: $dndEnabled, applyFromTomorrow: $applyFromTomorrow)';
 }
 
 
