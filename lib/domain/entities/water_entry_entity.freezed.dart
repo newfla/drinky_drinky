@@ -26,16 +26,21 @@ $WaterEntryEntityCopyWith<WaterEntryEntity> get copyWith => _$WaterEntryEntityCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is WaterEntryEntity&&(identical(other.id, id) || other.id == id)&&(identical(other.amountMl, amountMl) || other.amountMl == amountMl)&&(identical(other.loggedAt, loggedAt) || other.loggedAt == loggedAt)&&(identical(other.dateKey, dateKey) || other.dateKey == dateKey));
+  final _this = this as WaterEntryEntity;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is WaterEntryEntity&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.amountMl, _this.amountMl) || other.amountMl == _this.amountMl)&&(identical(other.loggedAt, _this.loggedAt) || other.loggedAt == _this.loggedAt)&&(identical(other.dateKey, _this.dateKey) || other.dateKey == _this.dateKey));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,id,amountMl,loggedAt,dateKey);
+int get hashCode {
+  final _this = this as WaterEntryEntity;
+  return Object.hash(runtimeType,_this.id,_this.amountMl,_this.loggedAt,_this.dateKey);
+}
 
 @override
 String toString() {
-  return 'WaterEntryEntity(id: $id, amountMl: $amountMl, loggedAt: $loggedAt, dateKey: $dateKey)';
+  final _this = this as WaterEntryEntity;
+  return 'WaterEntryEntity(id: ${_this.id}, amountMl: ${_this.amountMl}, loggedAt: ${_this.loggedAt}, dateKey: ${_this.dateKey})';
 }
 
 
@@ -228,16 +233,18 @@ _$WaterEntryEntityCopyWith<_WaterEntryEntity> get copyWith => __$WaterEntryEntit
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _WaterEntryEntity&&(identical(other.id, id) || other.id == id)&&(identical(other.amountMl, amountMl) || other.amountMl == amountMl)&&(identical(other.loggedAt, loggedAt) || other.loggedAt == loggedAt)&&(identical(other.dateKey, dateKey) || other.dateKey == dateKey));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _WaterEntryEntity&&(identical(other.id, id) || other.id == id)&&(identical(other.amountMl, amountMl) || other.amountMl == amountMl)&&(identical(other.loggedAt, loggedAt) || other.loggedAt == loggedAt)&&(identical(other.dateKey, dateKey) || other.dateKey == dateKey));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,id,amountMl,loggedAt,dateKey);
+int get hashCode {
+    return Object.hash(runtimeType,id,amountMl,loggedAt,dateKey);
+}
 
 @override
 String toString() {
-  return 'WaterEntryEntity(id: $id, amountMl: $amountMl, loggedAt: $loggedAt, dateKey: $dateKey)';
+    return 'WaterEntryEntity(id: $id, amountMl: $amountMl, loggedAt: $loggedAt, dateKey: $dateKey)';
 }
 
 
